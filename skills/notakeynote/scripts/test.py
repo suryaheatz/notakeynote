@@ -19,11 +19,14 @@ with sp() as p:
     n = g.locator('#thumbs .th').count(); ok(n > 0, f'{n} thumbnails')
     ok(g.evaluate("async()=>{await document.fonts.ready;return ![...document.fonts].some(f=>f.status=='error')}"), 'no font failed to load')
     ok(g.evaluate("[...document.querySelectorAll('img')].every(i=>i.naturalWidth>0)"), 'all images embedded')
-    ov = g.evaluate("""()=>{const bad=[],host=document.createElement('div');host.style.cssText='position:fixed;left:0;top:0;width:1920px;height:1080px;visibility:hidden';document.body.append(host);
-      JSON.parse(document.getElementById('data').textContent).slides.forEach((m,j)=>{host.innerHTML=m.html;const s=host.firstElementChild,r=s.getBoundingClientRect();
-        for(const e of s.querySelectorAll('h1,h2,h3,p,b,button,li,img')){const q=e.getBoundingClientRect();if(q.width&&!e.closest('.ans,.fc')&&(q.bottom>r.bottom+2||q.right>r.right+2||q.top<r.top-2||q.left<r.left-2)){bad.push(j+1);break}}});
-      host.remove();return bad}""")
-    ok(not ov, f'no overflowing slides {ov}')
+    ov = g.evaluate("""()=>{const bad=[],clip=[],host=document.createElement('div');host.style.cssText='position:fixed;left:0;top:0;width:1920px;height:1080px;visibility:hidden';document.body.append(host);
+      JSON.parse(document.getElementById('data').textContent).slides.forEach((m,j)=>{host.innerHTML=m.html;const s=host.firstElementChild;s.classList.add('on');const r=s.getBoundingClientRect();
+        s.querySelectorAll('.myth').forEach(x=>x.classList.add('open'));
+        for(const e of s.querySelectorAll('h1,h2,h3,p,b,button,li,img')){const q=e.getBoundingClientRect();if(q.width&&!e.closest('.fc')&&(q.bottom>r.bottom+2||q.right>r.right+2||q.top<r.top-2||q.left<r.left-2)){bad.push(j+1);break}}
+        for(const e of s.querySelectorAll('.fa,.card,.ans,.rk>div,.sort')){if(e.clientHeight&&e.scrollHeight>e.clientHeight+3){clip.push(j+1);break}}});
+      host.remove();return [bad,clip]}""")
+    ok(not ov[0], f'no overflowing slides {ov[0]}')
+    ok(not ov[1], f'no clipped cards/activities {ov[1]}')
     if g.locator('#frame [data-ed]').count():
         g.locator('#frame [data-ed]').first.click(); g.keyboard.press('Control+A'); g.keyboard.type('Edited line')
         ok('edited line' in g.locator('#frame').inner_text().lower(), 'text editing')

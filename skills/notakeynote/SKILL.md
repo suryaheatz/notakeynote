@@ -37,7 +37,7 @@ Read any source material first, then ask only what it doesn't already answer:
 
 ## 2. Content & design rules
 - **First-principles order:** Establish the foundational concept/context *before* testing the audience with a Myth/Fact, quiz, or complex metrics.
-- **Single point of focus per slide:** Every slide must have **one** clear visual hero (one claim, one hero number, or one visual). Never put 3 equal-weight giant KPIs + a multi-line caveat paragraph on the same slide — everything fights for attention. If showing multiple numbers, make **one** the hero (larger/accented) and the others secondary/muted, or reveal them step-by-step with `data-steps`.
+- **Single point of focus per slide:** Use the built-in archetypes in `assets/layouts.css` (`ly-stat-rows`, `ly-stat-hero`, `ly-2col`, `ly-quote`, `.k`, `.src`) instead of inventing ad-hoc CSS grids. Every slide must have **one** clear visual hero (one claim, one hero number, or one visual). Never put 3 equal-weight giant KPIs + a multi-line caveat paragraph on the same slide — everything fights for attention. Keep flashcard backs (`.fa.bk`) concise (≤ 18 words) so they never clip.
 - **Caveats go in Speaker Notes:** Keep slides scannable. Put methodology disclaimers, caveats, and long explanations in `<aside class="notes">...</aside>`, not as a 3-line paragraph on the slide (keep only a short 1-line source citation if needed).
 - **Balanced 1920×1080 canvas:** Use centered layout (`.s.c`) or a 2-column split for single-quote / Myth-or-Fact slides so half the slide is never dead empty.
 - Stick to the source material within the deviation level agreed. Never invent facts, numbers or quotes.

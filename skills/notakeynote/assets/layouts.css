@@ -1,0 +1,27 @@
+/* Content archetypes: geometry lives here; theme.css owns colors, fonts, borders, and shadows. */
+:root{--accent:#0066CC;--muted:#6E6E73;--surface:rgba(128,128,128,.08);--border:rgba(128,128,128,.22);--radius:20px}
+.s .k{font-size:26px;font-weight:700;color:var(--accent);letter-spacing:.03em}
+.s .src{font-size:22px;color:var(--muted);margin-top:auto;padding-top:20px;line-height:1.35}
+
+/* Stat rows: big accent figure paired with concise explanation */
+.s .ly-stat-rows{display:grid;gap:36px;max-width:1420px}
+.s .ly-stat-rows>div{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:40px;align-items:baseline}
+.s .ly-stat-rows .num{font-size:92px;font-weight:800;line-height:1;letter-spacing:-.03em;color:var(--accent);font-variant-numeric:tabular-nums}
+.s .ly-stat-rows .desc{font-size:34px;line-height:1.35;color:var(--muted)}
+
+/* Single hero stat: one dominant number + one claim */
+.s .ly-stat-hero{display:flex;flex-direction:column;gap:20px;max-width:1300px}
+.s.c .ly-stat-hero{align-items:center}
+.s .ly-stat-hero .num{font-size:164px;font-weight:800;line-height:.95;letter-spacing:-.04em;color:var(--accent);font-variant-numeric:tabular-nums}
+.s .ly-stat-hero .desc{font-size:42px;line-height:1.3;color:var(--muted);max-width:1050px}
+
+/* Balanced two-column layout & cards */
+.s .ly-2col{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:stretch}
+.s .card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:38px 42px;display:flex;flex-direction:column;gap:16px}
+.s .card h3{font-size:38px;font-weight:700;line-height:1.2}
+.s .card p,.s .card li{font-size:30px;line-height:1.4;color:var(--muted)}
+
+/* Editorial quote */
+.s .ly-quote{border-left:8px solid var(--accent);padding:8px 0 8px 44px;max-width:1360px;display:flex;flex-direction:column;gap:22px}
+.s .ly-quote blockquote{font-size:52px;font-weight:600;line-height:1.22;letter-spacing:-.02em}
+.s .ly-quote cite{font-style:normal;font-size:28px;color:var(--muted)}

@@ -130,7 +130,7 @@ def photo_slide(sec, name, idx):
 
 theme = rd(os.path.join(proj, 'theme.css'))
 no_remote(css_remote(theme), 'theme.css')
-css = rd(f'{assets}/app.css') + rd(f'{assets}/activities.css') + rd(f'{assets}/photos.css') + inline(theme)
+css = rd(f'{assets}/app.css') + rd(f'{assets}/activities.css') + rd(f'{assets}/photos.css') + rd(f'{assets}/layouts.css') + inline(theme)
 for f in cfg['files']:
     raw = rd(os.path.join(proj, f['slides']))
     parsed = Slides(raw, f['slides'])

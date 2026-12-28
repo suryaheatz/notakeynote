@@ -289,7 +289,17 @@ def c37():
         note_ok=len(j['slides'])==2 and j['slides'][1]['notes']=='Welcome everyone!'
     t=subprocess.run([sys.executable,'-I',f'{S}/test.py',str(out)],capture_output=True,text=True,timeout=150) if ok_build else None
     case('37 md2deck.py converts Markdown + speaker notes into a valid offline deck', ok_build and note_ok and t and t.returncode==0, r.stderr.strip()[:140])
-for f in (c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c37): guard(f.__name__, f)
+def c38():
+    arch=(S_('<p class="k">Claims</p><h2>Numbers</h2><div class="ly-stat-rows"><div><span class="num">~2 lakh</span><span class="desc">Stores cited</span></div></div><p class="src">Source: test</p>')+
+          S_('<div class="ly-quote"><blockquote>Design is taste.</blockquote><cite>Team</cite></div>'))
+    d1,r1=project('arch',[('Arch',arch)])
+    t1=subprocess.run([sys.executable,'-I',f'{S}/test.py',str(d1/'out/Arch.html')],capture_output=True,text=True,timeout=150)
+    clip_html=S_('<h2>Clip</h2><div class="fcs"><div class="fc"><div><div class="fa"><b>Front</b></div><div class="fa bk"><p>'+('Very long flashcard explanation word '*18)+'</p></div></div></div></div>')
+    d2,r2=project('clip',[('Clip',clip_html)])
+    t2=subprocess.run([sys.executable,'-I',f'{S}/test.py',str(d2/'out/Clip.html')],capture_output=True,text=True,timeout=150)
+    bad_clip=[l for l in t2.stdout.splitlines() if l.startswith('FAIL') and 'clipped' in l]
+    case('38 Archetypes pass test.py and overstuffed flashcard is caught as clipped', r1.returncode==0 and t1.returncode==0 and r2.returncode==0 and t2.returncode!=0 and bool(bad_clip), f't1={t1.returncode}, t2={t2.returncode}, {bad_clip}')
+for f in (c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c37,c38): guard(f.__name__, f)
 
 for f in (c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12): guard(f.__name__, f)
 for f,h in ((c13,basic),(c14,basic),(c15,basic),(c16,basic),(c17,basic),(c18,basic),(c19,allacts),(c20,allacts),(c21,allacts),(c22,allacts),(c23,allacts),(c36,basic)):

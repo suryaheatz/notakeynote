@@ -54,9 +54,9 @@ body{background:#141414}
 .editing .s,.editing .s *{transition:none!important}
 .editing .bl .h{opacity:1}.editing .ans{display:block}.editing .rv{display:none}.editing .sort span{opacity:1}
 .editing .fc>div{transform:none!important;transform-style:flat}
-.editing .fa,.editing .fa.bk{transform:none;backface-visibility:visible;height:48%;padding:10px 20px}
+.editing .fa,.editing .fa.bk{transform:none;backface-visibility:visible;height:47%;padding:12px 22px;overflow:auto}
 .editing .fa.bk{top:auto}.editing .fa:not(.bk){bottom:auto}.editing .fa::after{display:none}
-.editing .fa b{font-size:32px}.editing .fa p{font-size:23px}
+.editing .fa b{font-size:28px}.editing .fa p{font-size:21px;line-height:1.3}
 /* slide show */
 #show{display:none;position:fixed;inset:0;z-index:40;background:#000;font:13px "Segoe UI",Inter,sans-serif;color:#d6d6d6}
 #show.full,#show.presenter{display:block}
