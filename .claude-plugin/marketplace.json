@@ -1,0 +1,13 @@
+{
+  "name": "suryaheatz",
+  "description": "Offline, PowerPoint-style HTML presentations with presenter view and interactive activities.",
+  "owner": { "name": "Konijeti Surya Teja" },
+  "plugins": [
+    {
+      "name": "notakeynote",
+      "source": "./",
+      "description": "Offline, PowerPoint-style HTML decks with presenter view and interactive activities.",
+      "version": "1.0.0"
+    }
+  ]
+}

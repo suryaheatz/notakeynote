@@ -1,0 +1,15 @@
+/* Behaviour every deck needs. Loaded before theme.css; the theme owns the look. */
+*{box-sizing:border-box;margin:0}
+.s{position:absolute;inset:0;padding:120px 144px;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;background:var(--slide-bg);overflow:hidden}
+.s.on{opacity:1;visibility:visible}
+.bl>div{transition:opacity .4s}.bl .h{opacity:.08;cursor:pointer}
+.ans{display:none}.open .ans{display:block}.open .rv{display:none}
+.vote{display:flex;gap:24px}.vote button.sel{outline:3px solid currentColor}.vote button.ok{background:#0071E3;color:#fff}.vote button.no{background:#F57C00;color:#fff}.myth.open .vote button{pointer-events:none}
+.fcs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.fc{height:264px;perspective:1600px;cursor:pointer}.fc>div{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .5s}.fc.f>div{transform:rotateY(180deg)}
+.fa{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;display:flex;align-items:center;justify-content:center;text-align:center;padding:32px;background:#eee}.fa.bk{transform:rotateY(180deg)}
+.sorts{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}.sort{display:flex;justify-content:space-between;align-items:center}.sort span{opacity:0;transition:opacity .3s}.sort.f span{opacity:1}
+.rk{display:grid;gap:16px}.rk>div{display:flex;align-items:center;gap:20px;cursor:grab}.rk>div.d{opacity:.35}.rk span{margin-left:auto;display:flex;gap:8px}
+.timer{display:flex;gap:16px}.tb{font-variant-numeric:tabular-nums}
+button{font:inherit;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}

@@ -1,0 +1,35 @@
+/* Photo layouts. build.py picks one per slide from the photo's size, kind and count, and adds the class. */
+.s .ph{margin:0;overflow:hidden;position:relative;min-width:0;min-height:0}
+.s .ph img{display:block;width:100%;height:100%;object-fit:cover}
+.s .ph-text{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:44px;min-width:0}
+.s.ph-solo>.ph-text{display:none}
+/* full: photo behind the text, with a dark layer strong enough for white text (--ov is worked out from the photo) */
+.s.ph-full{color:#fff}
+.s.ph-full>.ph{position:absolute;inset:0}
+.s.ph-full>.ph::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,var(--ov,.5))}
+.s.ph-full .ph-text :is(h1,h2,h3,p,li,b,span,.k):not(button *){color:#fff}
+/* split: text on one half, photo filling the other */
+.s.ph-split{display:grid;grid-template-columns:1fr 1fr;padding:0;gap:0}
+.s.ph-split>.ph{grid-column:2;grid-row:1;height:100%}
+.s.ph-split>.ph-text{grid-column:1;grid-row:1;padding:120px 96px 120px 144px}
+.s.ph-split.ph-left>.ph{grid-column:1}
+.s.ph-split.ph-left>.ph-text{grid-column:2;padding:120px 144px 120px 96px}
+.s.ph-split.ph-solo{grid-template-columns:1fr}.s.ph-split.ph-solo>.ph{grid-column:1}
+/* framed: smaller rounded photo beside the text (lower resolution photos) */
+.s.ph-framed{display:grid;grid-template-columns:1.3fr 1fr;gap:96px;align-items:center}
+.s.ph-framed>.ph{grid-column:2;grid-row:1;border-radius:28px;aspect-ratio:4/3;max-height:700px}
+.s.ph-framed>.ph-text{grid-column:1;grid-row:1}
+/* whole: screenshots, charts and diagrams are never cropped */
+.s.ph-whole{display:grid;grid-template-columns:1fr 1.7fr;gap:80px;align-items:center}
+.s.ph-whole>.ph{grid-column:2;grid-row:1;height:760px}
+.s.ph-whole>.ph img{object-fit:contain}
+.s.ph-whole>.ph-text{grid-column:1;grid-row:1}
+.s.ph-framed.ph-solo,.s.ph-whole.ph-solo{grid-template-columns:1fr}
+.s.ph-framed.ph-solo>.ph,.s.ph-whole.ph-solo>.ph{grid-column:1;justify-self:center;width:100%}
+/* grid: two to four photos side by side under the text */
+.s.ph-grid{display:grid;grid-template-columns:repeat(var(--n,3),1fr);grid-template-rows:auto 560px;gap:36px;align-content:center}
+.s.ph-grid.ph-solo{grid-template-rows:560px}
+.s.ph-n2{--n:2}.s.ph-n3{--n:3}.s.ph-n4{--n:4}
+.s.ph-grid>.ph{grid-row:2;border-radius:20px}.s.ph-grid.ph-solo>.ph{grid-row:1}
+.s.ph-grid>.ph-text{grid-column:1/-1;grid-row:1}
+.s.ph-grid>.ph.contain img{object-fit:contain}
