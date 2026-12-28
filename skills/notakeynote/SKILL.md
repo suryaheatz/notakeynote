@@ -40,6 +40,7 @@ Read any source material first, then ask only what it doesn't already answer:
 - **Single point of focus per slide:** Use the built-in archetypes in `assets/layouts.css` (`ly-stat-rows`, `ly-stat-hero`, `ly-2col`, `ly-quote`, `.k`, `.src`) instead of inventing ad-hoc CSS grids. Every slide must have **one** clear visual hero (one claim, one hero number, or one visual). Never put 3 equal-weight giant KPIs + a multi-line caveat paragraph on the same slide — everything fights for attention. Keep flashcard backs (`.fa.bk`) concise (≤ 18 words) so they never clip.
 - **Caveats go in Speaker Notes:** Keep slides scannable. Put methodology disclaimers, caveats, and long explanations in `<aside class="notes">...</aside>`, not as a 3-line paragraph on the slide (keep only a short 1-line source citation if needed).
 - **Balanced 1920×1080 canvas:** Use centered layout (`.s.c`) or a 2-column split for single-quote / Myth-or-Fact slides so half the slide is never dead empty.
+- **Taste registry & anti-patterns:** Before authoring slides, read `../../taste/anti-patterns.md` (hard red lines) and `../../taste/library.json` (match `tone_tags` and `compiled` `ly-*` archetypes to the user's vibe; never repeat the same layout on two consecutive slides).
 - Stick to the source material within the deviation level agreed. Never invent facts, numbers or quotes.
 - Flag conflicts inside the source and any figure that could not be verified, in the reply, not on the slides.
 - Write for the named audience and fit the stated duration, including time for activities and Q&A.
