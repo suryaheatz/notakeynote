@@ -27,8 +27,10 @@ Loaded after the engine CSS and `assets/activities.css`, so it can override anyt
 ```
 Scope slide styles under `.s` or deck classes. Do not style `#app`, bare `body`, or bare `button` (the editor chrome uses them; write `.s button`). Slides are 1920x1080 px.
 
-## Slides
-Each slide is one top-level `<section class="s ...">...</section>`. No nested `<section>`. Add your own layout classes after `s`.
+## Slides & Layout Discipline
+Each slide is one top-level `<section class="s ...">...</section>`. No nested `<section>`. Add your own layout classes after `s` (e.g. `s c` for centered, `s dark` for dark background).
+- **One focal point per slide:** Avoid 3 equal-weight hero stats + a caveat paragraph on one slide. Use one hero metric + secondary/muted context, or `data-steps` to reveal progressively.
+- **Speaker notes:** Put caveats, disclaimers, and talking points inside `<aside class="notes">...</aside>` inside the `<section>` — `build.py` extracts them into Presenter View and strips them from the slide.
 
 ## Activities: required markup
 The engine wires behaviour by class name. Keep the structure; style freely.

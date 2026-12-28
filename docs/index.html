@@ -54,7 +54,7 @@ body{background:#141414}
 .editing [data-ed]:hover{outline:2px dashed rgba(150,150,150,.55)}
 .editing [data-ed]:focus{outline:2px solid #D35230}
 .editing .s,.editing .s *{transition:none!important}
-.editing .bl .h{opacity:1}.editing .ans{display:block}.editing .sort span{opacity:1}
+.editing .bl .h{opacity:1}.editing .ans{display:block}.editing .rv{display:none}.editing .sort span{opacity:1}
 .editing .fc>div{transform:none!important;transform-style:flat}
 .editing .fa,.editing .fa.bk{transform:none;backface-visibility:visible;height:48%;padding:10px 20px}
 .editing .fa.bk{top:auto}.editing .fa:not(.bk){bottom:auto}.editing .fa::after{display:none}
@@ -98,8 +98,9 @@ body.aud{background:#000;margin:0;overflow:hidden}
 .s{position:absolute;inset:0;padding:120px 144px;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s;background:var(--slide-bg);overflow:hidden}
 .s.on{opacity:1;visibility:visible}
 .bl>div{transition:opacity .4s}.bl .h{opacity:.08;cursor:pointer}
-.ans{display:none}.open .ans{display:block}.open .rv{display:none}
-.vote{display:flex;gap:24px}.vote button.sel{outline:3px solid currentColor}.vote button.ok{background:#0071E3;color:#fff}.vote button.no{background:#F57C00;color:#fff}.myth.open .vote button{pointer-events:none}
+.ans{display:none;max-width:1100px;padding:24px 32px;border-radius:16px;background:rgba(128,128,128,.08);line-height:1.45}.open .ans{display:block}.open .rv{display:none}
+.myth{display:flex;flex-direction:column;gap:28px}.s.c .myth{align-items:center}
+.vote{display:flex;gap:20px;flex-wrap:wrap}.vote button.sel{outline:3px solid currentColor}.vote button.ok{background:#0071E3;color:#fff}.vote button.no{background:#F57C00;color:#fff}.myth.open .vote button{pointer-events:none}
 .fcs{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .fc{height:264px;perspective:1600px;cursor:pointer}.fc>div{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .5s}.fc.f>div{transform:rotateY(180deg)}
 .fa{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;display:flex;align-items:center;justify-content:center;text-align:center;padding:32px;background:#eee}.fa.bk{transform:rotateY(180deg)}
