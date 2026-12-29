@@ -1,10 +1,10 @@
 # Authoring a notakeynote Deck
 
-## Output Architecture
+## Output Structure
 A built deck is a single self-contained `.html` file containing:
-1. `<style>` block with the `1920x1080` stage, editor chrome, presenter view, activities, and theme tokens.
-2. `<script type="application/json" id="data">` with `{ title, file, header, language, slides: [{ html, notes }] }`.
-3. `<script id="appjs">` powering Normal editing, `+ New slide`, Undo/Redo, Slide Sorter, `F5` slideshow, `Alt+F5` Presenter View + synced Audience popup, Pen/Laser/Black screen, Webcam PiP, and `Ctrl+S` save.
+1. Embedded styling for the `1920x1080` stage, editor chrome, presenter view, activities, and theme tokens.
+2. A JSON data block (`id="data"`) holding `{ title, file, header, language, slides: [{ html, notes }] }`.
+3. Interactive presentation logic powering Normal editing, `+ New slide`, Undo/Redo, Slide Sorter, `F5` slideshow, `Alt+F5` Presenter View with synced Audience window, Pen/Laser/Black screen, Webcam PiP, and `Ctrl+S` save.
 
 ## Slides & Locked Archetypes
 Each slide is one top-level `<section class="s ...">...</section>` (no nested `<section>`). Use these archetypes instead of ad-hoc grids:
