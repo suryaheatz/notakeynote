@@ -44,8 +44,15 @@ Ask in plain words:
 | **Approval stops** | None (build & test) | Outline | Outline, templates, photos, pilot | Same |
 | **Handoff kit & backup PDF** | No | No | Offered | Yes |
 
-### Four starting looks
-`clean` (quiet, bright — Inter), `dot-matrix` (black with dot grid — Doto), `year-in-review` (loud colour fields — Figtree), `survey` (soft grey & green cards — Nunito Sans). All fonts are SIL Open Font License (OFL).
+### Nine starting looks (with locked SIL OFL fonts)
+- **Classic 4:** `clean` (Inter), `dot-matrix` (Doto), `year-in-review` (Figtree), `survey` (Nunito Sans).
+- **5 Collage-Trained Styles (from `taste/`):** `editorial-volt` (Space Grotesk), `swiss-vermilion` (DM Sans), `cobalt-bento` (Plus Jakarta Sans), `forest-editorial` (Figtree), `mono-swiss` (Inter).
+
+*(Layouts can be mixed and colors adapted, while each style keeps its paired OFL font.)*
+
+## Use with Gemini, Antigravity, Cursor, or ChatGPT
+- **Antigravity / Gemini CLI / Cursor / Codex:** `skills/notakeynote/SKILL.md` and `skills/taste-trainer/SKILL.md` follow the open Agent Skills standard — copy or point your agent's skills folder to `skills/notakeynote/`.
+- **ChatGPT / Gemini Web:** Web chat apps don't install `.claude-plugin` marketplaces natively, so either ask ChatGPT/Gemini to write a `---`-separated Markdown deck with `Note:` speaker notes and build it locally with `md2deck.py`, or attach `skills/notakeynote/` to a Custom GPT / Gem with Python enabled.
 
 ---
 
