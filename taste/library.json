@@ -131,7 +131,7 @@
     },
     {
       "archetype_id": "ly-pillars-4-num",
-      "status": "queued",
+      "status": "compiled",
       "source_vibe": "editorial-volt",
       "composition": "4-column-tall-cards",
       "density": "tight-bento",
@@ -143,7 +143,7 @@
     },
     {
       "archetype_id": "ly-bento-asymmetric",
-      "status": "queued",
+      "status": "compiled",
       "source_vibe": "cobalt-bento",
       "composition": "asymmetric-bento",
       "density": "tight-bento",
@@ -155,7 +155,7 @@
     },
     {
       "archetype_id": "ly-bottom-title",
-      "status": "queued",
+      "status": "compiled",
       "source_vibe": "editorial-volt",
       "composition": "bottom-anchor-title",
       "density": "tight-bento",
@@ -167,7 +167,7 @@
     },
     {
       "archetype_id": "ly-split-stack",
-      "status": "queued",
+      "status": "compiled",
       "source_vibe": "mono-swiss",
       "composition": "asymmetric-bento",
       "density": "tight-bento",
@@ -179,7 +179,7 @@
     },
     {
       "archetype_id": "ly-kpi-bento",
-      "status": "queued",
+      "status": "compiled",
       "source_vibe": "editorial-volt",
       "composition": "bento-metrics",
       "density": "tight-bento",
@@ -191,7 +191,7 @@
     },
     {
       "archetype_id": "ly-swiss-divider",
-      "status": "queued",
+      "status": "compiled",
       "source_vibe": "swiss-vermilion",
       "composition": "section-numeral",
       "density": "airy",

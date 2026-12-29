@@ -299,7 +299,19 @@ def c38():
     t2=subprocess.run([sys.executable,'-I',f'{S}/test.py',str(d2/'out/Clip.html')],capture_output=True,text=True,timeout=150)
     bad_clip=[l for l in t2.stdout.splitlines() if l.startswith('FAIL') and 'clipped' in l]
     case('38 Archetypes pass test.py and overstuffed flashcard is caught as clipped', r1.returncode==0 and t1.returncode==0 and r2.returncode==0 and t2.returncode!=0 and bool(bad_clip), f't1={t1.returncode}, t2={t2.returncode}, {bad_clip}')
-for f in (c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c37,c38): guard(f.__name__, f)
+def c39():
+    html=(
+        S_('<div class="ly-pillars-4-num"><div class="pillar acc"><div><h3>One</h3><p>First step</p></div><span class="num">01</span></div><div class="pillar"><div><h3>Two</h3><p>Second step</p></div><span class="num">02</span></div><div class="pillar dk"><div><h3>Three</h3><p>Third step</p></div><span class="num">03</span></div><div class="pillar"><div><h3>Four</h3><p>Fourth step</p></div><span class="num">04</span></div></div>')+
+        S_('<div class="ly-bento-asymmetric"><div class="anchor"><h3>Hero</h3><p>Anchor summary</p></div><div class="subgrid"><div class="card"><h3>Sub A</h3><p>Detail A</p></div><div class="card"><h3>Sub B</h3><p>Detail B</p></div></div></div>')+
+        S_('<div class="ly-bottom-title"><div class="top-cards"><div class="card"><h3>A</h3><p>Note</p></div><div class="card"><h3>B</h3><p>Note</p></div><div class="card"><h3>C</h3><p>Note</p></div></div><div class="foot"><h2>Bottom Title</h2><p>Short sub</p></div></div>')+
+        S_('<div class="ly-split-stack"><div class="stack"><div class="card"><h3>Item 1</h3><p>Short</p></div><div class="card"><h3>Item 2</h3><p>Short</p></div></div><div><h2>Right Title</h2><p>Lead</p></div></div>')+
+        S_('<div class="ly-kpi-bento"><div class="kpi acc"><span class="num">94%</span><span class="lbl">Completion</span></div><div class="kpi"><span class="num">3x</span><span class="lbl">Faster</span></div></div>')+
+        S_('<div class="ly-swiss-divider"><span class="num">01</span><div><h2>Section</h2><p>Intro line</p></div></div>')
+    )
+    d,r=project('newarch',[('NewArch',html)])
+    t=subprocess.run([sys.executable,'-I',f'{S}/test.py',str(d/'out/NewArch.html')],capture_output=True,text=True,timeout=150) if r.returncode==0 else None
+    case('39 All 6 Pinterest-trained layouts build and pass test.py', r.returncode==0 and t and t.returncode==0, r.stderr.strip()[:140])
+for f in (c25,c26,c27,c28,c29,c30,c31,c32,c33,c34,c35,c37,c38,c39): guard(f.__name__, f)
 
 for f in (c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12): guard(f.__name__, f)
 for f,h in ((c13,basic),(c14,basic),(c15,basic),(c16,basic),(c17,basic),(c18,basic),(c19,allacts),(c20,allacts),(c21,allacts),(c22,allacts),(c23,allacts),(c36,basic)):

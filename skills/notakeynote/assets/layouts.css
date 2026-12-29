@@ -25,3 +25,43 @@
 .s .ly-quote{border-left:8px solid var(--accent);padding:8px 0 8px 44px;max-width:1360px;display:flex;flex-direction:column;gap:22px}
 .s .ly-quote blockquote{font-size:52px;font-weight:600;line-height:1.22;letter-spacing:-.02em}
 .s .ly-quote cite{font-style:normal;font-size:28px;color:var(--muted)}
+
+/* 4 numbered tall pillars (01..04) with alternating accent & dark cards */
+.s .ly-pillars-4-num{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:stretch}
+.s .ly-pillars-4-num .pillar{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:34px 30px;display:flex;flex-direction:column;justify-content:space-between;min-height:460px;gap:24px}
+.s .ly-pillars-4-num .pillar.acc{background:var(--accent);color:var(--accent-ink,#fff);border-color:var(--accent)}
+.s .ly-pillars-4-num .pillar.dk{background:#111;color:#fff;border-color:#111}
+.s .ly-pillars-4-num h3{font-size:32px;font-weight:700;line-height:1.2}
+.s .ly-pillars-4-num p{font-size:24px;line-height:1.38;opacity:.82}
+.s .ly-pillars-4-num .num{font-size:84px;font-weight:800;line-height:1;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+
+/* Asymmetric bento: 1 large anchor card + stacked/grid supporting cards */
+.s .ly-bento-asymmetric{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;align-items:stretch}
+.s .ly-bento-asymmetric .anchor{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:42px;display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.s .ly-bento-asymmetric .anchor h3{font-size:48px;font-weight:800;line-height:1.12}
+.s .ly-bento-asymmetric .subgrid{display:grid;gap:22px}
+
+/* Bottom-anchored display title: cards/visuals on top, oversized title at bottom */
+.s .ly-bottom-title{display:flex;flex-direction:column;justify-content:space-between;height:100%;gap:36px}
+.s .ly-bottom-title .top-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.s .ly-bottom-title .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding-top:16px}
+.s .ly-bottom-title .foot h2{font-size:86px;line-height:1;margin:0}
+.s .ly-bottom-title .foot p{max-width:520px;font-size:28px;color:var(--muted)}
+
+/* Split stack: tall left visual/numeral + stacked cards + right title */
+.s .ly-split-stack{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.s .ly-split-stack .stack{display:grid;gap:18px}
+
+/* KPI bento: 2-4 bold metrics inside distinct rounded cards */
+.s .ly-kpi-bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.s .ly-kpi-bento .kpi{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:36px 32px;display:flex;flex-direction:column;gap:14px}
+.s .ly-kpi-bento .kpi.acc{background:var(--accent);color:var(--accent-ink,#fff);border-color:var(--accent)}
+.s .ly-kpi-bento .kpi .num{font-size:88px;font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.s .ly-kpi-bento .kpi .lbl{font-size:26px;line-height:1.35;opacity:.85}
+
+/* Swiss section divider: giant 01/02 numeral + hairline rule + tight title */
+.s .ly-swiss-divider{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:end;border-top:2px solid var(--border);padding-top:44px}
+.s .ly-swiss-divider .num{font-size:210px;font-weight:800;line-height:.85;letter-spacing:-.05em;color:var(--accent);font-variant-numeric:tabular-nums}
+.s .ly-swiss-divider h2{font-size:84px;line-height:1.04}
+.s .ly-swiss-divider p{font-size:32px;color:var(--muted);margin-top:14px;max-width:760px}
+

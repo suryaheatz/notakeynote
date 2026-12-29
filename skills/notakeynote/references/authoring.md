@@ -34,6 +34,12 @@ Each slide is one top-level `<section class="s ...">...</section>`. No nested `<
   - **Hero stat** (1 dominant number + 1 claim): `<div class="ly-stat-hero"><span class="num">42%</span><p class="desc">Explanation...</p></div>`
   - **Two-column cards**: `<div class="ly-2col"><div class="card"><h3>Left</h3><p>...</p></div><div class="card"><h3>Right</h3><p>...</p></div></div>`
   - **Editorial quote**: `<div class="ly-quote"><blockquote>...</blockquote><cite>...</cite></div>`
+  - **4 numbered pillars**: `<div class="ly-pillars-4-num"><div class="pillar acc"><div><h3>Title</h3><p>Short copy</p></div><span class="num">01</span></div>...</div>` (use `.acc` or `.dk` on 1–2 pillars for contrast)
+  - **Asymmetric bento**: `<div class="ly-bento-asymmetric"><div class="anchor"><h3>Hero</h3><p>...</p></div><div class="subgrid"><div class="card">...</div><div class="card">...</div></div></div>`
+  - **Bottom-anchored title**: `<div class="ly-bottom-title"><div class="top-cards"><div class="card">...</div></div><div class="foot"><h2>Big title</h2><p>Sub</p></div></div>`
+  - **Split stack**: `<div class="ly-split-stack"><div class="stack"><div class="card">...</div></div><div><h2>Title</h2><p>...</p></div></div>`
+  - **KPI bento (2–4 cards)**: `<div class="ly-kpi-bento"><div class="kpi acc"><span class="num">94%</span><span class="lbl">1-line label</span></div>...</div>`
+  - **Swiss section divider**: `<div class="ly-swiss-divider"><span class="num">01</span><div><h2>Section</h2><p>1-line intro</p></div></div>`
   - **Kicker & quiet source**: `<p class="k">Section kicker</p>` at top, `<p class="src">Source: ...</p>` at bottom.
 - **One focal point per slide:** Avoid 3 equal-weight hero stats + a caveat paragraph on one slide. Keep flashcard backs (`.fa.bk`) concise (≤ 18 words) so text never clips.
 - **Speaker notes:** Put caveats, disclaimers, and talking points inside `<aside class="notes">...</aside>` inside the `<section>` — `build.py` extracts them into Presenter View and strips them from the slide.
