@@ -2,7 +2,7 @@
 
 ## Output Structure
 A built deck is a single self-contained `.html` file containing:
-1. Embedded styling for the `1920x1080` stage, editor chrome, presenter view, activities, and theme tokens.
+1. Embedded styling for the `1920x1080` stage, editor chrome, presenter view, activities, and style variables.
 2. A JSON data block (`id="data"`) holding `{ title, file, header, language, slides: [{ html, notes }] }`.
 3. Interactive presentation logic powering Normal editing, `+ New slide`, Undo/Redo, Slide Sorter, `F5` slideshow, `Alt+F5` Presenter View with synced Audience window, Pen/Laser/Black screen, Webcam PiP, and `Ctrl+S` save.
 
