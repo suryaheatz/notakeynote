@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "rule": "Fonts are locked per style voice and must NEVER be interchanged arbitrarily; layouts and colors may be adapted.",
+  "voices": {
+    "tight-grotesk-edgy": {
+      "family": "Space Grotesk",
+      "package": "@fontsource-variable/space-grotesk",
+      "file": "space-grotesk.woff2",
+      "license": "SIL Open Font License 1.1",
+      "paired_styles": ["editorial-volt"],
+      "traits": ["edgy", "geometric", "agency", "high-contrast"]
+    },
+    "swiss-editorial": {
+      "family": "DM Sans",
+      "package": "@fontsource-variable/dm-sans",
+      "file": "dm-sans.woff2",
+      "license": "SIL Open Font License 1.1",
+      "paired_styles": ["swiss-vermilion"],
+      "traits": ["swiss", "editorial", "bold-display", "clean-grid"]
+    },
+    "saas-bento": {
+      "family": "Plus Jakarta Sans",
+      "package": "@fontsource-variable/plus-jakarta-sans",
+      "file": "plus-jakarta-sans.woff2",
+      "license": "SIL Open Font License 1.1",
+      "paired_styles": ["cobalt-bento"],
+      "traits": ["tech", "saas", "pitch-deck", "friendly-geometric"]
+    },
+    "executive-warm": {
+      "family": "Figtree",
+      "package": "@fontsource-variable/figtree",
+      "file": "figtree.woff2",
+      "license": "SIL Open Font License 1.1",
+      "paired_styles": ["forest-editorial", "year-in-review"],
+      "traits": ["executive", "calm", "sustainability", "editorial"]
+    },
+    "swiss-neutral": {
+      "family": "Inter",
+      "package": "@fontsource-variable/inter",
+      "file": "inter.woff2",
+      "license": "SIL Open Font License 1.1",
+      "paired_styles": ["mono-swiss", "clean"],
+      "traits": ["minimal", "monochrome", "neutral", "swiss"]
+    },
+    "mono-dot": {
+      "family": "Doto",
+      "package": "@fontsource-variable/doto",
+      "file": "doto.woff2",
+      "license": "SIL Open Font License 1.1",
+      "paired_styles": ["dot-matrix"],
+      "traits": ["retro-tech", "dark", "pixel-dot"]
+    }
+  }
+}

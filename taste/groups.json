@@ -1,0 +1,225 @@
+{
+  "rule": "Layouts can be adopted across groups and colors adapted, but each group font_family is locked.",
+  "groups": {
+    "editorial-volt": {
+      "label": "Editorial Volt",
+      "font_voice": "tight-grotesk-edgy",
+      "font_family": "Space Grotesk",
+      "deck_types": [
+        "agency-proposal",
+        "pitch-deck",
+        "product-launch",
+        "creative-workshop"
+      ],
+      "arrangements": [
+        "ly-pillars-4-num",
+        "ly-bento-asymmetric",
+        "ly-kpi-bento",
+        "ly-bottom-title"
+      ],
+      "description": "High-contrast acid volt + obsidian + warm stone, tight grotesk type, mixed photo-in-card bento.",
+      "slide_count": 165,
+      "whitespace_profile": {
+        "tight-bento": 132,
+        "balanced": 16,
+        "airy": 17
+      },
+      "density_profile": {
+        "image-heavy": 103,
+        "balanced": 32,
+        "data-heavy": 25,
+        "text-heavy": 5
+      },
+      "bg_mode_profile": {
+        "light": 118,
+        "dark": 47
+      },
+      "sample_slides": [
+        "pin011_0046.png",
+        "pin012_0048.png",
+        "pin013_0051.png",
+        "pin014_0054.png",
+        "pin015_0061.png",
+        "pin018_0076.png",
+        "pin018_0077.png",
+        "pin018_0078.png"
+      ]
+    },
+    "swiss-vermilion": {
+      "label": "Swiss Vermilion",
+      "font_voice": "swiss-editorial",
+      "font_family": "DM Sans",
+      "deck_types": [
+        "executive-report",
+        "agency-proposal",
+        "strategy-deck",
+        "workshop"
+      ],
+      "arrangements": [
+        "ly-swiss-divider",
+        "ly-stat-rows",
+        "ly-bottom-title",
+        "ly-quote"
+      ],
+      "description": "Warm paper & charcoal with bold vermilion accents, strict Swiss gridlines, oversized numerals.",
+      "slide_count": 300,
+      "whitespace_profile": {
+        "tight-bento": 227,
+        "balanced": 26,
+        "airy": 47
+      },
+      "density_profile": {
+        "image-heavy": 177,
+        "balanced": 78,
+        "text-heavy": 10,
+        "data-heavy": 35
+      },
+      "bg_mode_profile": {
+        "light": 265,
+        "dark": 35
+      },
+      "sample_slides": [
+        "pin006_0012.png",
+        "pin006_0013.png",
+        "pin006_0014.png",
+        "pin006_0015.png",
+        "pin006_0016.png",
+        "pin006_0017.png",
+        "pin006_0018.png",
+        "pin006_0019.png"
+      ]
+    },
+    "cobalt-bento": {
+      "label": "Cobalt Bento",
+      "font_voice": "saas-bento",
+      "font_family": "Plus Jakarta Sans",
+      "deck_types": [
+        "pitch-deck",
+        "saas-product",
+        "investor-update",
+        "training"
+      ],
+      "arrangements": [
+        "ly-bento-asymmetric",
+        "ly-kpi-bento",
+        "ly-2col",
+        "ly-split-stack"
+      ],
+      "description": "Crisp white & deep navy with cobalt blue accents, SaaS bento cards, clean metric callouts.",
+      "slide_count": 120,
+      "whitespace_profile": {
+        "tight-bento": 105,
+        "airy": 6,
+        "balanced": 9
+      },
+      "density_profile": {
+        "balanced": 38,
+        "image-heavy": 71,
+        "text-heavy": 2,
+        "data-heavy": 9
+      },
+      "bg_mode_profile": {
+        "light": 94,
+        "dark": 26
+      },
+      "sample_slides": [
+        "pin007_0022.png",
+        "pin007_0023.png",
+        "pin007_0024.png",
+        "pin007_0025.png",
+        "pin007_0026.png",
+        "pin007_0027.png",
+        "pin007_0028.png",
+        "pin007_0030.png"
+      ]
+    },
+    "forest-editorial": {
+      "label": "Forest Editorial",
+      "font_voice": "executive-warm",
+      "font_family": "Figtree",
+      "deck_types": [
+        "executive-report",
+        "esg-sustainability",
+        "research-brief",
+        "workshop"
+      ],
+      "arrangements": [
+        "ly-stat-rows",
+        "ly-2col",
+        "ly-pillars-4-num",
+        "ly-quote"
+      ],
+      "description": "Deep pine & soft sage surfaces, calm executive hierarchy, generous breathing room.",
+      "slide_count": 64,
+      "whitespace_profile": {
+        "airy": 11,
+        "balanced": 11,
+        "tight-bento": 42
+      },
+      "density_profile": {
+        "data-heavy": 16,
+        "text-heavy": 4,
+        "balanced": 15,
+        "image-heavy": 29
+      },
+      "bg_mode_profile": {
+        "light": 43,
+        "dark": 21
+      },
+      "sample_slides": [
+        "pin001_0001.png",
+        "pin001_0002.png",
+        "pin001_0003.png",
+        "pin001_0004.png",
+        "pin001_0005.png",
+        "pin001_0006.png",
+        "pin001_0007.png",
+        "pin001_0008.png"
+      ]
+    },
+    "mono-swiss": {
+      "label": "Mono Swiss",
+      "font_voice": "swiss-neutral",
+      "font_family": "Inter",
+      "deck_types": [
+        "minimal-pitch",
+        "architecture-portfolio",
+        "executive-brief",
+        "design-review"
+      ],
+      "arrangements": [
+        "ly-swiss-divider",
+        "ly-split-stack",
+        "ly-stat-hero",
+        "ly-quote"
+      ],
+      "description": "Strict monochrome black/white/stone, 1px hairline dividers, giant section numerals.",
+      "slide_count": 68,
+      "whitespace_profile": {
+        "tight-bento": 44,
+        "airy": 22,
+        "balanced": 2
+      },
+      "density_profile": {
+        "balanced": 25,
+        "text-heavy": 11,
+        "image-heavy": 27,
+        "data-heavy": 5
+      },
+      "bg_mode_profile": {
+        "dark": 16,
+        "light": 52
+      },
+      "sample_slides": [
+        "pin007_0021.png",
+        "pin007_0029.png",
+        "pin015_0058.png",
+        "pin017_0067.png",
+        "pin017_0068.png",
+        "pin017_0069.png",
+        "pin017_0072.png",
+        "pin019_0082.png"
+      ]
+    }
+  }
+}

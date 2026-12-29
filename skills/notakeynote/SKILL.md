@@ -32,7 +32,7 @@ Read any source material first, then ask only what it doesn't already answer:
 3. **Duration**, and is it split across days or sessions? (Decides slide count and whether to make one file per session.)
 4. **Deviation**: how far may the content leave the source? Offer: none, light rewording for slides, or free to add examples and research.
 5. Light mode, dark mode, or a mix of both? For a mix, suggest where each goes (dark for section openers, timers and closers; light for reading-heavy slides). If unsure: light for bright rooms and projectors, dark for dim rooms or large LED screens.
-6. A starting look: offer the four in `styles/` as starting points, or a fresh direction. Never reuse a previous client's look by default.
+6. A starting look: run `python3 -I ../../taste/recommend.py` with the user's brief answers (`--deck-type`, `--density`, `--whitespace`, `--bg-mode`) and offer the top matching style groups from `../../taste/groups.json` (plus the 4 classic looks in `styles/`). **Font lock rule:** layouts can be adopted across groups and colors can be adapted to user wishes, **but never swap a style's locked font family** (`../../taste/fonts.json`). Never reuse a previous client's look by default.
 7. Per project: presenter intro slide with photo, pre-filled speaker notes, brand assets, folder of photos.
 
 ## 2. Content & design rules

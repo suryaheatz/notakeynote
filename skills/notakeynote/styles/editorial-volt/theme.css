@@ -1,4 +1,4 @@
-@font-face{font-family:D;src:url(inter.woff2) format('woff2');font-weight:100 900}
+@font-face{font-family:D;src:url(space-grotesk.woff2) format('woff2');font-weight:100 900}
 :root{
   --slide-bg:#F2EFE9;--slide-ink:#111111;--slide-font:D,sans-serif;
   --accent:#D8FF00;--accent-ink:#111111;--muted:#52524E;--surface:#FFFFFF;--border:rgba(17,17,17,.12);--radius:22px;
