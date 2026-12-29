@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": 2,
+  "source_pins": 163,
   "vibes": [
     {
       "vibe_id": "editorial-volt",
@@ -7,7 +8,7 @@
       "tokens_hint": {
         "bg": "#F7F7F5",
         "ink": "#111111",
-        "accent": "#F2FF00",
+        "accent": "#E5FF00",
         "accent_ink": "#111111",
         "dark_surface": "#111111"
       },
@@ -15,7 +16,76 @@
       "typography_voice": "tight-grotesk",
       "surface_rhythm": "alternating-accent-dark-light",
       "density": "tight-bento",
-      "tone_tags": ["edgy", "non-conventional", "modern-agency", "high-contrast"]
+      "tone_tags": ["edgy", "non-conventional", "modern-agency", "high-contrast", "volt", "lime"],
+      "exemplars": ["#002", "#005", "#014", "#018", "#029", "#033", "#036", "#038", "#060", "#078", "#107", "#126", "#141"]
+    },
+    {
+      "vibe_id": "swiss-vermilion",
+      "palette_mode": "duotone-plus-accent",
+      "tokens_hint": {
+        "bg": "#F4F3EF",
+        "ink": "#141414",
+        "accent": "#FF4D29",
+        "accent_ink": "#FFFFFF",
+        "dark_surface": "#141414"
+      },
+      "edge_character": "swiss-sharp",
+      "typography_voice": "tight-grotesk",
+      "surface_rhythm": "hairline-grid-with-bold-blocks",
+      "density": "balanced",
+      "tone_tags": ["swiss", "editorial", "bold", "agency", "orange", "red"],
+      "exemplars": ["#003", "#006", "#015", "#022", "#023", "#024", "#046", "#062", "#079", "#134", "#146", "#148", "#156"]
+    },
+    {
+      "vibe_id": "forest-editorial",
+      "palette_mode": "duotone-plus-accent",
+      "tokens_hint": {
+        "bg": "#F5F7F4",
+        "ink": "#12211A",
+        "accent": "#16A34A",
+        "accent_ink": "#FFFFFF",
+        "dark_surface": "#0F291E"
+      },
+      "edge_character": "soft-rounded",
+      "typography_voice": "tight-grotesk",
+      "surface_rhythm": "subtle-tint-cards",
+      "density": "balanced",
+      "tone_tags": ["sustainability", "editorial", "calm", "green", "sage", "executive"],
+      "exemplars": ["#001", "#008", "#013", "#019", "#026", "#057", "#082", "#084", "#106", "#116", "#130", "#136", "#151"]
+    },
+    {
+      "vibe_id": "cobalt-bento",
+      "palette_mode": "duotone-plus-accent",
+      "tokens_hint": {
+        "bg": "#F8FAFC",
+        "ink": "#0F172A",
+        "accent": "#2563EB",
+        "accent_ink": "#FFFFFF",
+        "dark_surface": "#0B1636"
+      },
+      "edge_character": "soft-rounded",
+      "typography_voice": "tight-grotesk",
+      "surface_rhythm": "subtle-tint-cards",
+      "density": "tight-bento",
+      "tone_tags": ["tech", "saas", "pitch-deck", "blue", "clean", "product"],
+      "exemplars": ["#007", "#020", "#031", "#032", "#051", "#056", "#070", "#076", "#081", "#086", "#090", "#122", "#163"]
+    },
+    {
+      "vibe_id": "mono-swiss",
+      "palette_mode": "monochrome-high-contrast",
+      "tokens_hint": {
+        "bg": "#F5F5F5",
+        "ink": "#111111",
+        "accent": "#111111",
+        "accent_ink": "#FFFFFF",
+        "dark_surface": "#111111"
+      },
+      "edge_character": "swiss-sharp",
+      "typography_voice": "tight-grotesk",
+      "surface_rhythm": "hairline-grid-with-bold-blocks",
+      "density": "airy",
+      "tone_tags": ["minimal", "monochrome", "swiss", "luxury", "architecture", "editorial"],
+      "exemplars": ["#025", "#027", "#030", "#041", "#044", "#054", "#059", "#073", "#080", "#088", "#093", "#127", "#131", "#160"]
     }
   ],
   "layouts": [
@@ -68,7 +138,20 @@
       "hierarchy_anchor": "numbered-cards",
       "when_to_use": "4 sequential steps, agenda items, or pillars with alternating accent/dark cards",
       "slots": ["kicker", "card[1..4].h3 (<=3w)", "card[1..4].body (<=12w)", "card[1..4].num (01..04)"],
-      "tone_tags": ["edgy", "non-conventional", "tight-bento"]
+      "tone_tags": ["edgy", "non-conventional", "tight-bento"],
+      "exemplars": ["#002", "#027", "#041", "#054", "#080", "#093", "#141"]
+    },
+    {
+      "archetype_id": "ly-bento-asymmetric",
+      "status": "queued",
+      "source_vibe": "cobalt-bento",
+      "composition": "asymmetric-bento",
+      "density": "tight-bento",
+      "hierarchy_anchor": "card-grid",
+      "when_to_use": "1 large anchor card + 2-3 smaller supporting metric or feature cards",
+      "slots": ["kicker", "h2", "anchor_card (<=20w)", "sub_cards[2..3] (<=12w each)"],
+      "tone_tags": ["bento", "saas", "modern", "tight-bento"],
+      "exemplars": ["#015", "#018", "#038", "#057", "#076", "#105", "#130", "#131"]
     },
     {
       "archetype_id": "ly-bottom-title",
@@ -79,29 +162,44 @@
       "hierarchy_anchor": "oversized-type",
       "when_to_use": "Visual cards or metrics in top 60%, giant display title anchored at bottom",
       "slots": ["top_cards[2..3] (<=12w each)", "h2 (<=7w)", "sub (<=14w)"],
-      "tone_tags": ["edgy", "non-conventional", "editorial"]
+      "tone_tags": ["edgy", "non-conventional", "editorial"],
+      "exemplars": ["#022", "#033", "#080", "#141"]
     },
     {
       "archetype_id": "ly-split-stack",
       "status": "queued",
-      "source_vibe": "editorial-volt",
+      "source_vibe": "mono-swiss",
       "composition": "asymmetric-bento",
       "density": "tight-bento",
       "hierarchy_anchor": "card-grid",
-      "when_to_use": "Tall left media + 3 stacked horizontal cards + right display title",
+      "when_to_use": "Tall left media or numeral + 3 stacked horizontal cards + right display title",
       "slots": ["left_media", "stack[1..3].h3 (<=6w)", "stack[1..3].p (<=12w)", "right_title (<=5w)"],
-      "tone_tags": ["edgy", "non-conventional", "agency-pitch"]
+      "tone_tags": ["edgy", "non-conventional", "agency-pitch"],
+      "exemplars": ["#044", "#068", "#141"]
     },
     {
-      "archetype_id": "ly-hero-kpis-bar",
+      "archetype_id": "ly-kpi-bento",
       "status": "queued",
       "source_vibe": "editorial-volt",
-      "composition": "top-split-bottom-banner",
+      "composition": "bento-metrics",
       "density": "tight-bento",
+      "hierarchy_anchor": "hero-number",
+      "when_to_use": "2-4 bold metrics inside distinct rounded cards with 1-line labels (no caveat paragraphs)",
+      "slots": ["kicker", "h2", "cards[2..4].num (<=3w)", "cards[2..4].label (<=8w)"],
+      "tone_tags": ["metrics", "pitch", "high-contrast"],
+      "exemplars": ["#012", "#018", "#038", "#051", "#056", "#060", "#102"]
+    },
+    {
+      "archetype_id": "ly-swiss-divider",
+      "status": "queued",
+      "source_vibe": "swiss-vermilion",
+      "composition": "section-numeral",
+      "density": "airy",
       "hierarchy_anchor": "oversized-type",
-      "when_to_use": "Cover or section opener with 2 micro-KPIs, oversized title, and dark bottom banner",
-      "slots": ["lead (<=8w)", "kpi[1..2] (<=4w)", "h1 (<=4w)", "banner_title (<=5w)", "banner_cols[1..2] (<=12w)"],
-      "tone_tags": ["edgy", "non-conventional", "cover"]
+      "when_to_use": "Section opener with giant 01/02 numeral, tight uppercase title, and hairline rule",
+      "slots": ["num (01..09)", "h2 (<=6w)", "sub (<=12w)"],
+      "tone_tags": ["swiss", "minimal", "divider"],
+      "exemplars": ["#022", "#030", "#041", "#092"]
     }
   ]
 }
