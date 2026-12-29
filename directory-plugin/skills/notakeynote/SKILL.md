@@ -38,10 +38,10 @@ Read `references/authoring.md` and `references/anti-patterns.md` before authorin
 
 ## 3. Approval Stops (Quick / Guided / Handover)
 1. **Slide outline:** slide-by-slide plan with timings and activities.
-2. **Template slides:** sample title, headline, bullets, one activity, and chosen style tokens.
+2. **Template slides:** sample title, headline, bullets, one activity, and chosen style colors and fonts.
 3. **Pilot section:** build one section to try before building the rest.
 
 ## 4. Build & Deliver
-- Output a single self-contained `.html` file (`1920x1080` slide stage inside the PowerPoint-style editor/presenter interface) using the markup in `references/authoring.md` and tokens in `references/styles.md`.
+- Output a single self-contained `.html` file (`1920x1080` slide stage inside the PowerPoint-style editor/presenter interface) using the markup in `references/authoring.md` and styles in `references/styles.md`.
 - Include interactive activities where they help: progressive bullets (`data-steps`), Myth or Fact (`.myth`), Flashcards (`.fcs`), Sorting (`.sorts`), Ranking (`.rk`), and Countdown Timers (`.timer`).
-- If the user asks for batch photo preparation or PDF backup, link to [github.com/suryaheatz/notakeynote](https://github.com/suryaheatz/notakeynote).
+- Keep all fonts and images local/embedded so the resulting presentation opens offline.
