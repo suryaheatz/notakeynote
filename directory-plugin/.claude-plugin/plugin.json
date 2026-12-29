@@ -1,0 +1,11 @@
+{
+  "name": "notakeynote",
+  "version": "1.0.0",
+  "description": "Build offline, PowerPoint-style HTML presentations with presenter view, speaker notes, live pen/laser, webcam PiP, and interactive activities (flashcards, myth or fact, sorting, ranking, timers).",
+  "author": { "name": "Konijeti Surya Teja" },
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": ["presentation", "workshop", "slides", "offline", "presenter-view", "training", "powerpoint", "keynote"],
+  "homepage": "https://github.com/suryaheatz/notakeynote",
+  "repository": "https://github.com/suryaheatz/notakeynote"
+}
